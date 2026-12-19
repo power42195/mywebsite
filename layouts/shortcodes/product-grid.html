@@ -1,23 +1,18 @@
-
-{{- /* raw html shortcode */ -}}
+{{- /* product grid shortcode */ -}}
 <div class="product-grid">
   {{ range where .Site.RegularPages "Section" "products" }}
     <div class="product-card">
-      {{ if .Params.image }}
-        <img
-  src="{{ .Params.image }}"
-  alt="{{ .Title }}"
-  style="width:100%;height:auto !important;max-height:none !important;object-fit:contain !important;display:block;"
->
+      {{ with .Params.image }}
+        <div class="product-image-wrapper">
+          < img src="{{ . }}" alt="{{ $.Title }}">
+        </div>
       {{ end }}
 
       <div class="product-info">
         <h4>{{ .Title }}</h4>
 
-        {{ if .Params.price }}
-          <div class="product-price">
-            ${{ .Params.price }}
-          </div>
+        {{ with .Params.price }}
+          <div class="product-price">${{ . }}</div>
         {{ end }}
 
         <a href=" " class="product-button">
