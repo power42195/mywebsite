@@ -2,42 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://example.org/products/%E5%8C%97%E4%BA%AC%E9%95%BF%E5%9F%8E/</loc>
+    <loc>http://localhost:1313/products/%E5%8C%97%E4%BA%AC%E9%95%BF%E5%9F%8E/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/products/%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%97%A8/</loc>
+    <loc>http://localhost:1313/products/%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%97%A8/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/products/%E5%90%89%E6%9E%97%E9%95%BF%E7%99%BD%E5%B1%B1/</loc>
+    <loc>http://localhost:1313/products/%E5%90%89%E6%9E%97%E9%95%BF%E7%99%BD%E5%B1%B1/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/products/%E6%A1%82%E6%9E%97%E5%B1%B1%E6%B0%B4/</loc>
+    <loc>http://localhost:1313/products/%E6%A1%82%E6%9E%97%E5%B1%B1%E6%B0%B4/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/products/%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%B9%96/</loc>
+    <loc>http://localhost:1313/products/%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%B9%96/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/categories/landmark/</loc>
+    <loc>http://localhost:1313/categories/landmark/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/</loc>
+    <loc>http://localhost:1313/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/products/%E5%AE%89%E5%BE%BD%E9%BB%84%E5%B1%B1/</loc>
+    <loc>http://localhost:1313/products/%E5%AE%89%E5%BE%BD%E9%BB%84%E5%B1%B1/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/products/</loc>
+    <loc>http://localhost:1313/products/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/products/%E8%A5%BF%E8%97%8F%E5%B8%83%E8%BE%BE%E6%8B%89%E5%AE%AB/</loc>
+    <loc>http://localhost:1313/products/%E8%A5%BF%E8%97%8F%E5%B8%83%E8%BE%BE%E6%8B%89%E5%AE%AB/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/products/%E8%A5%BF%E5%AE%89%E5%85%B5%E9%A9%AC%E4%BF%91/</loc>
+    <loc>http://localhost:1313/products/%E8%A5%BF%E5%AE%89%E5%85%B5%E9%A9%AC%E4%BF%91/</loc>
     <lastmod>2026-12-19T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://example.org/tags/</loc>
+    <loc>http://localhost:1313/tags/</loc>
   </url>
 </urlset>

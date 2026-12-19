@@ -1,19 +1,50 @@
-@media (max-width:768px) {
-  /* 徽章图标缩小，你截图里四个绿色印章图标 */
-  .feature-icon, .seal-badge {
-    width: 60px !important;
-    height: 60px !important;
-  }
-  .feature-item {
-    padding: 0.4rem !important;
-  }
-  /* 商品图片完整显示，不裁切 */
-  .product-card img {
+/* 商品网格 */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+/* 商品卡片 */
+.product-card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 1rem;
+    background: #fff;
+}
+
+/* 商品图片：完整显示，不裁剪 */
+.product-image {
+    display: block;
     width: 100%;
     height: auto;
     object-fit: contain;
-  }
-  .product-card {
-    overflow: visible;
-  }
+}
+
+/* 商品文字 */
+.product-info {
+    padding: 0 1rem;
+}
+
+.product-info h4 {
+    margin: 1rem 0 0.5rem;
+    font-size: 1rem;
+}
+
+.product-price {
+    color: #b00;
+    font-weight: bold;
+    margin-bottom: 0.8rem;
+}
+
+.product-button {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    background: #222;
+    color: #fff;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.9rem;
 }

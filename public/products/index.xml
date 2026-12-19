@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Products on Mochu Cultural &amp; Creative</title>
-        <link>https://example.org/products/</link>
+        <link>http://localhost:1313/products/</link>
         <description>Recent content in Products on Mochu Cultural &amp; Creative</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>en-us</language>
-        <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://example.org/products/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/products/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>Beijing Great Wall</title>
-            <link>https://example.org/products/%E5%8C%97%E4%BA%AC%E9%95%BF%E5%9F%8E/</link>
+            <link>http://localhost:1313/products/%E5%8C%97%E4%BA%AC%E9%95%BF%E5%9F%8E/</link>
             <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-            <guid>https://example.org/products/%E5%8C%97%E4%BA%AC%E9%95%BF%E5%9F%8E/</guid>
-            <description>&lt;img src=&#34;https://example.org/images/greatwall.jpg&#34; alt=&#34;Featured image of post Beijing Great Wall&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
+            <guid>http://localhost:1313/products/%E5%8C%97%E4%BA%AC%E9%95%BF%E5%9F%8E/</guid>
+            <description>&lt;img src=&#34;http://localhost:1313/images/greatwall.jpg&#34; alt=&#34;Featured image of post Beijing Great Wall&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
         </item><item>
             <title>BeijingTiananmen</title>
-            <link>https://example.org/products/%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%97%A8/</link>
+            <link>http://localhost:1313/products/%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%97%A8/</link>
             <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-            <guid>https://example.org/products/%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%97%A8/</guid>
-            <description>&lt;img src=&#34;https://example.org/images/tiananmen.jpg&#34; alt=&#34;Featured image of post BeijingTiananmen&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
+            <guid>http://localhost:1313/products/%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%97%A8/</guid>
+            <description>&lt;img src=&#34;http://localhost:1313/images/tiananmen.jpg&#34; alt=&#34;Featured image of post BeijingTiananmen&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
         </item><item>
             <title>Changbaishan Tianchi</title>
-            <link>https://example.org/products/%E5%90%89%E6%9E%97%E9%95%BF%E7%99%BD%E5%B1%B1/</link>
+            <link>http://localhost:1313/products/%E5%90%89%E6%9E%97%E9%95%BF%E7%99%BD%E5%B1%B1/</link>
             <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-            <guid>https://example.org/products/%E5%90%89%E6%9E%97%E9%95%BF%E7%99%BD%E5%B1%B1/</guid>
-            <description>&lt;img src=&#34;https://example.org/images/jilinchangbaishan.jpg&#34; alt=&#34;Featured image of post Changbaishan Tianchi&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
+            <guid>http://localhost:1313/products/%E5%90%89%E6%9E%97%E9%95%BF%E7%99%BD%E5%B1%B1/</guid>
+            <description>&lt;img src=&#34;http://localhost:1313/images/jilinchangbaishan.jpg&#34; alt=&#34;Featured image of post Changbaishan Tianchi&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
         </item><item>
             <title>Guilin Landscape</title>
-            <link>https://example.org/products/%E6%A1%82%E6%9E%97%E5%B1%B1%E6%B0%B4/</link>
+            <link>http://localhost:1313/products/%E6%A1%82%E6%9E%97%E5%B1%B1%E6%B0%B4/</link>
             <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-            <guid>https://example.org/products/%E6%A1%82%E6%9E%97%E5%B1%B1%E6%B0%B4/</guid>
-            <description>&lt;img src=&#34;https://example.org/images/guilinshanshui.jpg&#34; alt=&#34;Featured image of post Guilin Landscape&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
+            <guid>http://localhost:1313/products/%E6%A1%82%E6%9E%97%E5%B1%B1%E6%B0%B4/</guid>
+            <description>&lt;img src=&#34;http://localhost:1313/images/guilinshanshui.jpg&#34; alt=&#34;Featured image of post Guilin Landscape&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
         </item><item>
             <title>Hangzhou WestLake</title>
-            <link>https://example.org/products/%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%B9%96/</link>
+            <link>http://localhost:1313/products/%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%B9%96/</link>
             <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-            <guid>https://example.org/products/%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%B9%96/</guid>
-            <description>&lt;img src=&#34;https://example.org/images/hangzhouxihu.jpg&#34; alt=&#34;Featured image of post Hangzhou WestLake&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
+            <guid>http://localhost:1313/products/%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%B9%96/</guid>
+            <description>&lt;img src=&#34;http://localhost:1313/images/hangzhouxihu.jpg&#34; alt=&#34;Featured image of post Hangzhou WestLake&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
         </item><item>
             <title>Mount Huangshan</title>
-            <link>https://example.org/products/%E5%AE%89%E5%BE%BD%E9%BB%84%E5%B1%B1/</link>
+            <link>http://localhost:1313/products/%E5%AE%89%E5%BE%BD%E9%BB%84%E5%B1%B1/</link>
             <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-            <guid>https://example.org/products/%E5%AE%89%E5%BE%BD%E9%BB%84%E5%B1%B1/</guid>
-            <description>&lt;img src=&#34;https://example.org/images/huangshan.jpg&#34; alt=&#34;Featured image of post Mount Huangshan&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
+            <guid>http://localhost:1313/products/%E5%AE%89%E5%BE%BD%E9%BB%84%E5%B1%B1/</guid>
+            <description>&lt;img src=&#34;http://localhost:1313/images/huangshan.jpg&#34; alt=&#34;Featured image of post Mount Huangshan&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
         </item><item>
             <title>Tibet Potala Palace</title>
-            <link>https://example.org/products/%E8%A5%BF%E8%97%8F%E5%B8%83%E8%BE%BE%E6%8B%89%E5%AE%AB/</link>
+            <link>http://localhost:1313/products/%E8%A5%BF%E8%97%8F%E5%B8%83%E8%BE%BE%E6%8B%89%E5%AE%AB/</link>
             <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-            <guid>https://example.org/products/%E8%A5%BF%E8%97%8F%E5%B8%83%E8%BE%BE%E6%8B%89%E5%AE%AB/</guid>
-            <description>&lt;img src=&#34;https://example.org/images/xizangbudalagong.jpg&#34; alt=&#34;Featured image of post Tibet Potala Palace&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
+            <guid>http://localhost:1313/products/%E8%A5%BF%E8%97%8F%E5%B8%83%E8%BE%BE%E6%8B%89%E5%AE%AB/</guid>
+            <description>&lt;img src=&#34;http://localhost:1313/images/xizangbudalagong.jpg&#34; alt=&#34;Featured image of post Tibet Potala Palace&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
         </item><item>
             <title>Xi&#39;an Terracotta Warriors</title>
-            <link>https://example.org/products/%E8%A5%BF%E5%AE%89%E5%85%B5%E9%A9%AC%E4%BF%91/</link>
+            <link>http://localhost:1313/products/%E8%A5%BF%E5%AE%89%E5%85%B5%E9%A9%AC%E4%BF%91/</link>
             <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-            <guid>https://example.org/products/%E8%A5%BF%E5%AE%89%E5%85%B5%E9%A9%AC%E4%BF%91/</guid>
-            <description>&lt;img src=&#34;https://example.org/images/xianbingmayong.jpg&#34; alt=&#34;Featured image of post Xi&#39;an Terracotta Warriors&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
+            <guid>http://localhost:1313/products/%E8%A5%BF%E5%AE%89%E5%85%B5%E9%A9%AC%E4%BF%91/</guid>
+            <description>&lt;img src=&#34;http://localhost:1313/images/xianbingmayong.jpg&#34; alt=&#34;Featured image of post Xi&#39;an Terracotta Warriors&#34; /&gt;&lt;h3 id=&#34;great-wall-of-china&#34;&gt;Great Wall of China&#xA;&lt;/h3&gt;&lt;p&gt;Classic Chinese landmark acrylic fridge magnet.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Material: Clear acrylic + soft magnet&lt;/li&gt;&#xA;&lt;li&gt;Size: 50mm �� 50mm&lt;/li&gt;&#xA;&lt;li&gt;Hand printed&lt;/li&gt;&#xA;&lt;li&gt;Suitable for gift &amp;amp; collection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;</description>
         </item></channel>
 </rss>
