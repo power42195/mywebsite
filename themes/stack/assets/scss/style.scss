@@ -28,3 +28,23 @@
 
 @import "general.scss";
 @import "custom.scss";
+@media (max-width:768px) {
+  .feature-icon, .seal-badge {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  .feature-item {
+    padding: 0.4rem !important;
+  }
+  .product-card img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+  .product-card {
+    overflow: visible;
+  }
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}

@@ -1,0 +1,19 @@
+@media (max-width:768px) {
+  /* 徽章图标缩小，你截图里四个绿色印章图标 */
+  .feature-icon, .seal-badge {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  .feature-item {
+    padding: 0.4rem !important;
+  }
+  /* 商品图片完整显示，不裁切 */
+  .product-card img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+  .product-card {
+    overflow: visible;
+  }
+}
