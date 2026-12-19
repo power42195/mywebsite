@@ -27,3 +27,36 @@
     text-decoration: none;
     font-size: 0.9rem;
 }
+/* MOCHU：首页文章图片完整显示 */
+.article-list .article-image {
+    width: 100%;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+.article-list .article-image img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    display: block;
+}
+/* MOCHU - 修复手机端图片上下裁剪 */
+
+.article-list {
+    .article-image {
+        height: auto !important;
+        aspect-ratio: auto !important;
+        overflow: visible !important;
+
+        img {
+            width: 100% !important;
+            height: auto !important;
+            max-height: none !important;
+            aspect-ratio: auto !important;
+            object-fit: contain !important;
+            object-position: center !important;
+            display: block;
+        }
+    }
+}
