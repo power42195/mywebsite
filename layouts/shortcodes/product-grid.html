@@ -4,7 +4,11 @@
   {{ range where .Site.RegularPages "Section" "products" }}
     <div class="product-card">
       {{ if .Params.image }}
-        <img src="{{ .Params.image }}" alt="{{ .Title }}" class="product-image">
+        <img
+  src="{{ .Params.image }}"
+  alt="{{ .Title }}"
+  style="width:100%;height:auto !important;max-height:none !important;object-fit:contain !important;display:block;"
+>
       {{ end }}
 
       <div class="product-info">
