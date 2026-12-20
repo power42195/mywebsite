@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://mochushop.com/'
 locale = 'en-us'
 title = 'Mochu Cultural & Creative'
 theme = 'stack'
