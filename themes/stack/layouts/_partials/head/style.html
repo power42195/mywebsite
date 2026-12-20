@@ -1,3 +1,28 @@
-{{ $sass := resources.Get "scss/style.scss" }}
-{{ $style := $sass | toCSS (dict "transpiler" "dartsass" "silenceDeprecations" (slice "import")) | minify | resources.Fingerprint "sha256" }}
+{{- $sass := resources.Get "scss/style.scss" }}
+{{- $style := $sass | toCSS (dict "transpiler" "dartsass" "silenceDeprecations" (slice "import")) | minify | resources.Fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+
+<style>
+@media (max-width: 768px) {
+  /* 只控制首页卖点图标，不要碰商品图 */
+  .home-features img {
+    width: 40px !important;
+    height: auto !important;
+  }
+
+  /* 商品卡片 */
+  .product-card {
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  /* 商品图片：这里控制大小，改 width 数值就行 */
+  .product-card img {
+    width: 200px !important;
+    height: auto !important;
+    object-fit: contain !important;
+    background: #fff;
+    display: block !important;
+  }
+}
+</style>
