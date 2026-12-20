@@ -6,27 +6,19 @@
 
 .product-card {
     min-width: 0;
-    overflow: hidden;
+    overflow: visible !important;
+    height: auto !important;
 }
 
-.product-image-wrapper {
-    width: 100%;
-    height: auto;
-    overflow: visible;
-}
-
-.product-image-wrapper img {
+/* 专门覆盖商品卡片里那张带内联样式的图片 */
+.product-card img {
     width: 100% !important;
     height: auto !important;
-    max-height: none !important;
     object-fit: contain !important;
     display: block;
+    background: #ffffff;
 }
-    color: #fff;
-    border-radius: 4px;
-    text-decoration: none;
-    font-size: 0.9rem;
-}
+
 /* MOCHU：首页文章图片完整显示 */
 .article-list .article-image {
     width: 100%;
@@ -41,8 +33,8 @@
     object-fit: contain !important;
     display: block;
 }
-/* MOCHU - 修复手机端图片上下裁剪 */
 
+/* MOCHU - 修复手机端图片上下裁剪 */
 .article-list {
     .article-image {
         height: auto !important;

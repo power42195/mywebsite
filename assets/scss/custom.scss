@@ -1,0 +1,13 @@
+@media (max-width: 768px) {
+  .product-card {
+    overflow: visible !important;
+    height: auto !important;
+  }
+  .product-card img {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    background: #fff;
+    display: block;
+  }
+}
