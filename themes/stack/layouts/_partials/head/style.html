@@ -5,8 +5,8 @@
 <style>
 @media (max-width: 768px) {
   /* 只控制首页卖点图标，不要碰商品图 */
-  .home-features img {
-    width: 40px !important;
+  .feature-icon {
+    width: 70px !important;
     height: auto !important;
   }
 
@@ -18,11 +18,12 @@
 
   /* 商品图片：这里控制大小，改 width 数值就行 */
   .product-card img {
-    width: 200px !important;
-    height: auto !important;
-    object-fit: contain !important;
-    background: #fff;
-    display: block !important;
+     width: auto !important;
+     height: auto !important;
+     max-width: 140px !important;
+     object-fit: contain !important;
+     display: block !important;
+     margin: 0 auto !important;
   }
 }
 </style>
