@@ -9,7 +9,7 @@
             {{- $avatar := partial "helper/image" (dict "Image" . "Resources" resources "Context" $) -}}
             <figure class="site-avatar">
                 <a href="">
-                    < img src="{{ $avatar.Permalink }}" 
+                    <img src="{{ $avatar.Permalink }}" 
                         width="{{ $avatar.Width }}"
                         height="{{ $avatar.Height }}"
                         class="site-logo"
@@ -53,7 +53,7 @@
             {{ end }}
         </ol>
     {{- end -}}
-    <ol class="menu" id="main-menu">
+    <ul class="menu" id="main-menu">
         {{ $currentPage := . }}
         {{ range .Site.Menus.main }}
         {{ $active := or (eq $currentPage.RelPermalink .URL) (or ($currentPage.HasMenuCurrent "main" .) ($currentPage.IsMenuCurrent "main" .)) }}
@@ -92,5 +92,5 @@
 </li>
             </ol>
         </li>
-    </ol>
+    </ul>
 </aside>

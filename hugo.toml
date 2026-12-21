@@ -3,3 +3,13 @@ locale = 'en-us'
 title = 'Mochu Cultural & Creative'
 theme = 'stack'
 unsafe = true
+
+[menu]
+[[menu.main]]
+  name = "Home"
+  url = "/"
+  weight = 1
+[[menu.main]]
+  name = "Shop"
+  url = "/products/"
+  weight = 2

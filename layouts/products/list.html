@@ -1,0 +1,36 @@
+{{ define "main" }}
+<div class="all-products" style="max-width:1100px; margin:0 auto; padding:1.5rem;">
+    <h1 style="font-size:1.6rem; margin:0 0 1.5rem;">All Products</h1>
+
+    <div class="products-grid" style="display:grid; grid-template-columns:repeat(4, 1fr); gap:1.2rem;">
+        {{ range .RegularPages }}
+        <div class="product-card" style="border:1px solid #eee; border-radius:10px; padding:1rem; text-align:center;">
+            <a href=" ">
+                <img src="{{ .Params.image }}" alt="{{ .Title }}"
+                     style="width:100%; height:auto; border-radius:8px; margin-bottom:0.6rem;">
+            </a >
+            <h3 style="font-size:1.3rem; margin:0 0 0.4rem; font-weight:600;">{{ .Title }}</h3>
+            <p style="font-size:1.35rem; color:#444; margin:0 0 0.6rem; font-weight:600;">${{ .Params.price }}</p >
+
+            <button class="snipcart-add-item"
+                style="font-size:1.0rem; padding:0.5rem 1rem;"
+                data-item-id="{{ .Params.sku }}"
+                data-item-name="{{ .Title }}"
+                data-item-price="{{ .Params.price }}"
+                data-item-url="{{ .RelPermalink }}"
+                data-item-image="{{ .Params.image }}">
+                BUY NOW
+            </button>
+        </div>
+        {{ end }}
+    </div>
+</div>
+
+<style>
+@media (max-width: 768px) {
+    .products-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 0.8rem !important; }
+    .product-card h3 { font-size: 1rem !important; }
+    .product-card p { font-size: 1.05rem !important; }
+}
+</style>
+{{ end }}

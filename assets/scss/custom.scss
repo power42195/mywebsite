@@ -10,4 +10,22 @@
     background: #fff;
     display: block;
   }
+
+  /* 手机隐藏底部logo */
+  .sidebar-logo {
+    display: none !important;
+  }
+
+  /* 主菜单横向 */
+  .left-sidebar ul#main-menu {
+    list-style: none !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-left: 0 !important;
+  }
+  .left-sidebar ul#main-menu > li {
+    list-style: none !important;
+  }
 }
