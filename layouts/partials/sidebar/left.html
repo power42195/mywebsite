@@ -4,12 +4,11 @@
             <span class="hamburger-inner"></span>
         </span>
     </button>
-
     <header>
         {{ with .Site.Params.sidebar.avatar }}
             {{- $avatar := partial "helper/image" (dict "Image" . "Resources" resources "Context" $) -}}
             <figure class="site-avatar">
-                <a href=" ">
+                <a href="">
                     < img src="{{ $avatar.Permalink }}" 
                         width="{{ $avatar.Width }}"
                         height="{{ $avatar.Height }}"
@@ -24,19 +23,17 @@
         {{ end }}
         
         <div class="site-meta">
-            <h1 class="site-name"><a href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a ></h1>
+            <h1 class="site-name"><a href=" ">{{ .Site.Title }}</a ></h1>
             <h2 class="site-description">{{ .Site.Params.sidebar.subtitle }}</h2>
         </div>
     </header>
-
-    <!-- 这里是新增的 About Us -->
-    <div style="margin: 1rem 1rem 1.2rem; font-size: 0.85rem; line-height: 1.6;">
-        <h3 style="margin:0 0 0.4rem; font-size: 0.95rem;">About Us</h3>
-        <p style="margin:0;">
-            Mochu offers handmade Chinese landmark fridge magnets, featuring famous scenic spots across China.
+    <!-- 这里是新增的 About Us，增加color继承，适配深色浅色主题 -->
+    <div style="margin: 1rem 1rem 1.2rem; line-height: 1.6; color: inherit;">
+    <h3 style="margin:0 0 0.4rem; font-size: clamp(1.1rem,3vw,1.8rem); color: inherit;">Welcome to Mochu!</h3>
+    <p style="margin:0; font-size: clamp(0.9rem,2.6vw,1.5rem); color: inherit;">
+        Discover handmade creative products of Chinese landmarks, bringing the beauty of China's famous scenic spots to your home.
         </p >
     </div>
-
     {{- with .Site.Menus.social -}}
         <ol class="menu-social">
             {{ range . }}
@@ -56,7 +53,6 @@
             {{ end }}
         </ol>
     {{- end -}}
-
     <ol class="menu" id="main-menu">
         {{ $currentPage := . }}
         {{ range .Site.Menus.main }}
@@ -89,14 +85,11 @@
                         </select>
                     </li>
                 {{ end }}
-
-                {{ if .Site.Params.colorScheme.toggle }}
-                    <li id="dark-mode-toggle">
-                        {{ partial "helper/icon" "toggle-left" }}
-                        {{ partial "helper/icon" "toggle-right" }}
-                        <span>{{ T "darkMode" }}</span>
-                    </li>
-                {{ end }}
+                <li class="sidebar-logo">
+    <a href=" ">
+        <img src="/images/logo.png" alt="Mochu Logo" style="width: 180px; height: auto; display: block; margin: 0 auto;">
+    </a >
+</li>
             </ol>
         </li>
     </ol>
