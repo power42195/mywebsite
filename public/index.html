@@ -140,13 +140,18 @@ body {
 <div class="home-intro" style="margin-bottom:2rem;">
 
 <div style="position:relative;width:100%;margin-bottom:2rem;border-radius:16px;overflow:hidden;">
-  <img
-    src="/images/zhutu.webp"
-    alt="China Landmark Art Gifts"
-    style="width:100%;height:auto;display:block;"
-  >
+
+  <picture>
+    
+    <source media="(min-width: 769px)" srcset="/images/zhutu.webp">
+    
+    <source media="(max-width: 768px)" srcset="/images/zhutu-mobile.webp">
+    
+    <img src="/images/zhutu-mobile.webp" alt="China Landmark Art Gifts" style="width:100%;height:auto;display:block;">
+  </picture>
+
   
-  <div style="position:absolute;inset:0;background-color:rgba(0,0,0,0.35);"></div>
+  <div style="position:absolute;inset:0;background-color:rgba(0,0,0,0.08);"></div>
 
   <div style="
     position:absolute;
@@ -155,18 +160,17 @@ body {
     transform:translate(-50%,-50%);
     width:100%;
     text-align:center;
-    color:#ffffff;
+    color:#0B6120;
     padding:0 1rem;
     font-family: inherit;
-    box-sizing: border-box;
   ">
     
-    <h1 style="margin:0 0 0.5rem;font-size:clamp(1.6rem,6vw,4rem);text-shadow:0 1px 4px rgba(0,0,0,0.7);">China Landmark Art Gifts</h1>
-    <p style="margin:0 0 1rem;font-size:clamp(1rem,3vw,2rem);text-shadow:0 1px 4px rgba(0,0,0,0.7);">Unique handmade souvenirs for your collection.</p >
-    <a href=" " style="
+    <h1 style="margin:0 0 0.5rem;font-size:4rem;text-shadow:0 1px 4px rgba(0,0,0,0.7);">China Landmark Art Gifts</h1>
+    <p style="margin:0 0 2rem;font-size:2rem;text-shadow:0 1px 4px rgba(0,0,0,0.7);">Unique handmade souvenirs for your collection.</p >
+    <a href="/products/" style="
       display:inline-block;
       padding:0.6rem 1.2rem;
-      background:#b00;
+      background:#0B6120;
       color:#fff;
       border-radius:4px;
       text-decoration:none;

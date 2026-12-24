@@ -2,13 +2,18 @@
 <div class="home-intro" style="margin-bottom:2rem;">
 
 <div style="position:relative;width:100%;margin-bottom:2rem;border-radius:16px;overflow:hidden;">
-  <img
-    src="/images/zhutu.webp"
-    alt="China Landmark Art Gifts"
-    style="width:100%;height:auto;display:block;"
-  >
+
+  <picture>
+    <!-- 电脑端：769px 以上显示横图 -->
+    <source media="(min-width: 769px)" srcset="/images/zhutu.webp">
+    <!-- 手机端：768px 及以下显示竖图 -->
+    <source media="(max-width: 768px)" srcset="/images/zhutu-mobile.webp">
+    <!-- 兜底图片 -->
+    <img src="/images/zhutu-mobile.webp" alt="China Landmark Art Gifts" style="width:100%;height:auto;display:block;">
+  </picture>
+
   <!-- 半透明遮罩层 -->
-  <div style="position:absolute;inset:0;background-color:rgba(0,0,0,0.35);"></div>
+  <div style="position:absolute;inset:0;background-color:rgba(0,0,0,0.08);"></div>
 
   <div style="
     position:absolute;
@@ -17,18 +22,17 @@
     transform:translate(-50%,-50%);
     width:100%;
     text-align:center;
-    color:#ffffff;
+    color:#0B6120;
     padding:0 1rem;
     font-family: inherit;
-    box-sizing: border-box;
   ">
-    <!-- clamp(手机最小,动态,大屏最大)，大屏最大接近你原来4rem效果 -->
-    <h1 style="margin:0 0 0.5rem;font-size:clamp(1.6rem,6vw,4rem);text-shadow:0 1px 4px rgba(0,0,0,0.7);">China Landmark Art Gifts</h1>
-    <p style="margin:0 0 1rem;font-size:clamp(1rem,3vw,2rem);text-shadow:0 1px 4px rgba(0,0,0,0.7);">Unique handmade souvenirs for your collection.</p >
-    <a href=" " style="
+    <!-- 字号保持你原来的 4rem / 2rem，不改成 clamp -->
+    <h1 style="margin:0 0 0.5rem;font-size:4rem;text-shadow:0 1px 4px rgba(0,0,0,0.7);">China Landmark Art Gifts</h1>
+    <p style="margin:0 0 2rem;font-size:2rem;text-shadow:0 1px 4px rgba(0,0,0,0.7);">Unique handmade souvenirs for your collection.</p >
+    <a href="/products/" style="
       display:inline-block;
       padding:0.6rem 1.2rem;
-      background:#b00;
+      background:#0B6120;
       color:#fff;
       border-radius:4px;
       text-decoration:none;
