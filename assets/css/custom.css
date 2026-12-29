@@ -1,3 +1,8 @@
+.site-name a {
+  font-size: 30px;
+  font-weight: 800;
+}
+
 .product-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));

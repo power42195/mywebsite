@@ -13,3 +13,7 @@ unsafe = true
   name = "Shop"
   url = "/products/"
   weight = 2
+[[menu.main]]
+  name = "Tracking Order"
+  url = "/products/"
+  weight = 3
